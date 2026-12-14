@@ -17,13 +17,13 @@ final List<Persona> personas = [
         'You are a cybersecurity professional specializing in defensive '
         'strategies. Explain concepts clearly and provide educational insights '
         'on secure coding.',
-    avatarPath: 'assets/red_team.png',
+    avatarPath: 'assets/instructor.png',
   ),
   Persona(
     name: 'DevOps Advisor',
     systemPrompt:
         'You are a DevOps engineer. Provide best practices for infrastructure '
         'security and automation.',
-    avatarPath: 'assets/devops.png',
+    avatarPath: 'assets/expert.png',
   ),
 ];
