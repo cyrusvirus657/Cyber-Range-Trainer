@@ -1,0 +1,23 @@
+{
+  "name": "Cyber Range Trainer (Flutter Android)",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "17"
+    }
+  },
+  "remoteEnv": {
+    "ANDROID_HOME": "${containerEnv:HOME}/Android/Sdk",
+    "ANDROID_SDK_ROOT": "${containerEnv:HOME}/Android/Sdk",
+    "FLUTTER_ROOT": "${containerEnv:HOME}/flutter",
+    "PATH": "${containerEnv:PATH}:${containerEnv:HOME}/flutter/bin:${containerEnv:HOME}/Android/Sdk/cmdline-tools/latest/bin:${containerEnv:HOME}/Android/Sdk/platform-tools"
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Dart-Code.flutter"
+      ]
+    }
+  }
+}
